@@ -471,6 +471,7 @@ function draw(id, W) {
       x = d ? 890 : (W - w) / 2,
       Y = d ? 156 : 130;
     r(0, 0, d ? 740 : W, d ? 940 : 88, navy, 0);
+    go(d ? 60 : 16, d ? 56 : 18, 188, 56, "home", "Passline home");
     logo(d ? 72 : 24, d ? 64 : 26);
     if (d) {
       t(72, 212, "One shift. Eight vehicles.", 42, white, 1);
@@ -536,6 +537,7 @@ function draw(id, W) {
     if (d) {
       r(0, 0, 232, 940, navy, 0);
       logo(24, 24);
+      go(16, 12, 200, 60, "home", "Passline home");
       t(24, 102, "WORKSPACE", 12, "#B9CCDA", 1);
       nav.forEach((s, j) => {
         let Y = 136 + j * 54,
@@ -997,6 +999,7 @@ function draw(id, W) {
     if (id === 12)
       list("Navigation", [
         ...nav.map((s, j) => [s, "Open " + s.toLowerCase(), icons[j], j + 1]),
+        ["Passline home", "North corridor", "route", "home"],
         ["Sign out", "Return to login", "users", 0],
       ]);
     if (id === 13 || id === 17) {
@@ -1303,9 +1306,11 @@ function draw(id, W) {
   return { out, areas, H, W, id, name: W + " / " + names[id] };
 }
 function render() {
+  if (!location.hash || location.hash === "#home") return showHome();
   let W = innerWidth >= 1120 ? 1440 : innerWidth >= 660 ? 768 : 375,
     id = +location.hash.slice(1) || 0;
   if (!names[id]) id = 0;
+  document.title = names[id] + " | Passline";
   let { out, areas, H } = draw(id, W),
     p = document.createElement("main");
   p.style.cssText =
@@ -1320,6 +1325,9 @@ function render() {
       y +
       "px;" +
       (w ? "width:" + w + "px;height:" + h + "px;" : "");
+    if (o.name === "Panel") e.className = "surface";
+    if (type === "r" && x === 0 && y === 0 && c === navy) e.className = "rail";
+    if (type === "btn" && !alt) e.className = "primary";
     if (type === "t") {
       e.textContent = s;
       Object.assign(e.style, {
@@ -1359,5 +1367,8 @@ function render() {
   document.body.replaceChildren(p);
   scrollTo(0, 0);
 }
-onhashchange = onresize = render;
+onhashchange = render;
+onresize = () => {
+  if (!document.querySelector(".home")) render();
+};
 render();

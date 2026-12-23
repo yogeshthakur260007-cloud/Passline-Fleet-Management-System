@@ -58,3 +58,428 @@ button:focus-visible {
     transform: translateY(3px);
   }
 }
+:root {
+  --amber: #ffb74d;
+  --midnight: #071b30;
+}
+.surface {
+  box-shadow: 0 5px 18px #153a5d0a;
+}
+.rail {
+  background:
+    linear-gradient(
+      180deg,
+      rgba(5, 23, 43, 0.99) 32%,
+      rgba(7, 32, 53, 0.88) 77%,
+      rgba(7, 27, 48, 0.79)
+    ),
+    url("assets/corridor.jpg") 70% center/cover !important;
+}
+.primary {
+  box-shadow: 0 4px 12px #b76a091c;
+}
+.home {
+  isolation: isolate;
+  position: relative;
+  background: var(--midnight);
+  color: white;
+  min-height: 100vh;
+  min-height: 100svh;
+  display: flex;
+  flex-direction: column;
+  padding: 0 6.2vw;
+  overflow: hidden;
+}
+.home a {
+  color: inherit;
+  text-decoration: none;
+  display: flex;
+  align-items: center;
+  transition:
+    color 0.2s,
+    background 0.2s,
+    transform 0.2s;
+}
+.home svg {
+  width: 20px;
+  height: 20px;
+  flex-shrink: 0;
+}
+.scenery,
+.home:after {
+  position: absolute;
+  inset: 0;
+  z-index: -2;
+  background: url("assets/corridor.jpg") 64% center/cover no-repeat;
+}
+.home:after {
+  content: "";
+  z-index: -1;
+  background:
+    linear-gradient(
+      90deg,
+      rgba(3, 18, 36, 0.85),
+      rgba(3, 20, 38, 0.54) 35%,
+      transparent 72%
+    ),
+    linear-gradient(
+      180deg,
+      rgba(4, 22, 43, 0.63),
+      transparent 32%,
+      transparent 62%,
+      rgba(3, 18, 36, 0.94)
+    );
+}
+.home header,
+.home footer,
+.brand,
+.home nav,
+.home summary,
+.actions,
+.metrics {
+  display: flex;
+  align-items: center;
+}
+.home header {
+  height: 96px;
+  justify-content: space-between;
+  border-bottom: 1px solid #ffffff40;
+  position: relative;
+  z-index: 2;
+}
+.brand {
+  font-size: 27px;
+  font-weight: 700;
+  letter-spacing: -1.3px;
+  gap: 12px;
+}
+.brand b {
+  display: grid;
+  place-items: center;
+  background: var(--amber);
+  width: 40px;
+  height: 40px;
+  color: var(--midnight);
+  border-radius: 11px;
+}
+.brand svg {
+  width: 26px;
+  height: 26px;
+}
+.home nav {
+  gap: 3vw;
+  font-size: 15px;
+}
+.home summary {
+  cursor: pointer;
+  gap: 10px;
+  list-style: none;
+}
+.home summary::-webkit-details-marker {
+  display: none;
+}
+.home summary span {
+  width: 7px;
+  height: 7px;
+  border: solid currentColor;
+  border-width: 0 1.5px 1.5px 0;
+  transform: translateY(-2px) rotate(45deg);
+}
+.home details {
+  position: relative;
+}
+.home details div {
+  position: absolute;
+  top: calc(100% + 16px);
+  left: -18px;
+  border-radius: 14px;
+  background: #0a2239f5;
+  box-shadow: 0 16px 48px #02132b50;
+  border: 1px solid #ffffff40;
+  width: 205px;
+  padding: 8px;
+}
+.home details a {
+  padding: 13px;
+  gap: 12px;
+  border-radius: 9px;
+  font-size: 14px;
+}
+.home details a:hover {
+  background: #ffffff12;
+}
+.home nav a:hover,
+.home summary:hover,
+.home details[open] summary,
+.home footer a:hover {
+  color: var(--amber);
+}
+.login,
+.actions a {
+  gap: 12px;
+  font-weight: 700;
+  font-size: 15px;
+  border-radius: 9px;
+}
+.login {
+  border: 1px solid #ffffff96;
+  padding: 11px 21px;
+}
+.login span,
+.actions span {
+  font: 22px/1 Inter;
+}
+.home .mobileNav {
+  display: none;
+}
+.home article {
+  margin: auto 0;
+  padding: clamp(42px, 8vh, 140px) 0;
+}
+.eyebrow,
+.route small {
+  font:
+    13px "Roboto Mono",
+    monospace;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+.eyebrow:before {
+  content: "";
+  width: 42px;
+  height: 2px;
+  background: var(--amber);
+}
+.home h1 {
+  font-size: clamp(72px, 7.1vw, 128px);
+  line-height: 1.01;
+  letter-spacing: -0.064em;
+  margin: 26px 0 24px;
+}
+.home h1 span {
+  color: var(--amber);
+}
+.home p {
+  max-width: 480px;
+  font-size: clamp(17px, 1.28vw, 21px);
+  line-height: 1.6;
+  margin: 0;
+  color: #e0eaf4;
+  text-wrap: pretty;
+}
+.actions {
+  gap: 16px;
+  margin-top: 38px;
+}
+.actions a {
+  padding: 0 23px;
+  height: 56px;
+  border: 1px solid #ffffff69;
+  background: #071a303d;
+}
+.actions a:first-child {
+  background: var(--amber);
+  border-color: transparent;
+  color: var(--midnight);
+  gap: 22px;
+}
+.actions a:hover,
+.login:hover {
+  transform: translateY(-3px);
+  background: white;
+  color: var(--midnight);
+}
+.home footer {
+  border-top: 1px solid #ffffff45;
+  justify-content: space-between;
+  padding: 30px 0 38px;
+}
+.metrics a {
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 5px;
+  color: #d9e3ee;
+  font-size: 14px;
+  padding: 0 3.7vw;
+  border-left: 1px solid #ffffff3d;
+}
+.metrics a:first-child {
+  padding-left: 0;
+  border: none;
+}
+.metrics strong {
+  font: 32px/1.15 "Roboto Mono";
+  color: white;
+}
+.route {
+  flex-wrap: wrap;
+  width: 194px;
+  justify-content: space-between;
+  font-size: 15px;
+}
+.route small {
+  width: 100%;
+  font-size: 11px;
+  color: #c0d4e2;
+  margin-bottom: 11px;
+}
+.route i {
+  width: 52px;
+  height: 1px;
+  background: var(--amber);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.route i:before,
+.route i:after {
+  content: "";
+  width: 6px;
+  height: 6px;
+  background: var(--amber);
+  border-radius: 50%;
+}
+.home :focus-visible {
+  outline: 3px solid var(--amber);
+  outline-offset: 5px;
+}
+@media (prefers-reduced-motion: no-preference) {
+  .scenery {
+    animation: glide 20s ease-in-out alternate infinite;
+  }
+  @keyframes glide {
+    to {
+      transform: scale(1.055);
+    }
+  }
+  .home article {
+    animation: enter 0.55s ease-out;
+  }
+}
+@media (max-width: 900px) {
+  .home nav {
+    display: none;
+  }
+  .home .mobileNav {
+    display: block;
+    margin-left: 21px;
+  }
+  .mobileNav summary {
+    height: 44px;
+  }
+  .mobileNav svg {
+    width: 25px;
+    height: 25px;
+  }
+  .home .mobileNav div {
+    left: auto;
+    right: 0;
+    top: 100%;
+    max-height: 72svh;
+    overflow: auto;
+  }
+  .login {
+    margin-left: auto;
+  }
+  .home p {
+    max-width: 370px;
+  }
+  .scenery {
+    background-position: 70% center;
+  }
+}
+@media (max-width: 600px) {
+  .home {
+    padding: 0 5.4vw;
+    min-height: max(720px, 100svh);
+  }
+  .home header {
+    height: 76px;
+  }
+  .brand {
+    font-size: 22px;
+    gap: 8px;
+  }
+  .brand b {
+    width: 33px;
+    height: 33px;
+  }
+  .brand svg {
+    width: 21px;
+    height: 21px;
+  }
+  .login {
+    padding: 8px 12px;
+    font-size: 13px;
+    gap: 7px;
+  }
+  .login span {
+    font-size: 17px;
+  }
+  .home article {
+    margin: 0 0 auto;
+    padding: clamp(46px, 7svh, 82px) 0 190px;
+  }
+  .home h1 {
+    font-size: 13.6vw;
+    margin: 18px 0;
+    line-height: 1.02;
+  }
+  .home p {
+    font-size: 15px;
+    max-width: 330px;
+  }
+  .eyebrow {
+    font-size: 11px;
+  }
+  .actions {
+    gap: 10px;
+    margin-top: 24px;
+  }
+  .actions a {
+    padding: 0 13px;
+    font-size: 13px;
+    height: 48px;
+    gap: 7px;
+  }
+  .actions a:first-child {
+    gap: 10px;
+  }
+  .actions svg {
+    width: 17px;
+  }
+  .home footer {
+    padding: 20px 0 27px;
+  }
+  .home .route {
+    display: none;
+  }
+  .metrics {
+    width: 100%;
+    justify-content: space-between;
+  }
+  .metrics a {
+    padding: 0 0 0 6vw;
+    font-size: 12px;
+  }
+  .metrics strong {
+    font-size: 25px;
+  }
+  .scenery {
+    background-position: 78% bottom;
+    background-size: auto 72%;
+  }
+  .home:after {
+    background: linear-gradient(
+      180deg,
+      #071b30 0%,
+      #071b30 28%,
+      #061a30c9 43%,
+      #061a300c 68%,
+      #061a30ed 90%
+    );
+  }
+}

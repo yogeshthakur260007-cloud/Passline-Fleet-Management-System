@@ -54,3 +54,7 @@ Inter Bold headings use a 48, 36, 30, 24, 18 and 16 px scale. Inter Regular body
 - The 40 px controls are a prototype dimension. In development, extend touch hit areas to at least 44 px where spacing permits, support keyboard focus and announce validation errors.
 - Summary widgets show a shift snapshot. Five moving vehicles out of eight give 62.5% utilisation. December fuel volume of 946 litres at the sample price of ₹88 gives ₹83,248. Small KPI bars are illustrative. Use the labelled weekly charts for comparisons.
 - Production handoff would require access controls, verified GPS timestamps, map licensing, driver privacy controls and persistent form validation. Test the workflows with a dispatcher before connecting real data.
+
+## Home and navigation
+
+The route photograph is an AI-generated illustration of a freight run in the hills. On the desktop layout the cab sits to the right of the headline. The phone layout places the cab below the actions. The dashboard and map are available directly from the home page, while sign-in remains a separate sample flow. The browser version respects reduced-motion preferences and the Escape key closes open menus.
