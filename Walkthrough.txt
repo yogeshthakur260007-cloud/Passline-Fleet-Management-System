@@ -1,0 +1,122 @@
+0:00  Passline
+A morning shift on the road from Jalandhar to Mandi. Follow eight vehicles using sample data.
+
+0:05  Create an account
+The role choice separates the needs of managers, drivers and administrators.
+
+0:10  Start a shift
+A prefilled sign-in lets reviewers try the route without sharing any credentials.
+
+0:15  First look
+Five vehicles are moving. Three alerts need attention. Start with the brake check in Mandi.
+
+0:20  Check the vehicle
+The registration ends in 2041. Karan is parked at the depot, so the inspection can happen before his next trip.
+
+0:25  Book a service
+The vehicle and job carry over. Check the workshop, the time and the estimate before confirming.
+
+0:30  Keep a record
+The confirmation repeats the date, location and cost so a dispatcher can pass them on.
+
+0:35  Plan the week
+The dark circle marks today. Amber dates show booked work alongside the upcoming jobs.
+
+0:40  Review past work
+The service history pairs a date with a cost and a registration. This makes repeat visits easier to spot.
+
+0:45  Locate a vehicle
+The route is a schematic. The map pairs vehicle markers with a time so the team can judge how fresh the snapshot is.
+
+0:50  Narrow the map
+Filtering to moving vehicles removes parked units and the truck in service.
+
+0:55  Check a trip
+Simran is in Jalandhar. Her speed and plate appear on the map so the dispatcher can keep the route in view.
+
+1:00  Review the driver
+The same plate links the current assignment to Simran’s safety score and licence expiry.
+
+1:05  Edit a record
+Licence and assignment details share one short form. The values are examples.
+
+1:10  Compare drivers
+Each card puts the assigned vehicle next to the driver. Duty status is written out as well as colour coded.
+
+1:15  Find a vehicle
+The table keeps registration, driver and last location in one row. Select the heading to sort.
+
+1:20  Sort by plate
+The list now starts with HP 01. A sort arrow marks the change in reading order.
+
+1:25  Filter by status
+The moving filter reduces the eight records to five, matching the overview count.
+
+1:30  Select in bulk
+Two check marks show which records a bulk action would affect.
+
+1:35  Add a vehicle
+The registration is empty. Trying to save demonstrates how the form handles missing information.
+
+1:40  Recover from an error
+The message names the missing field. Select it to try a sample registration.
+
+1:45  Review the entry
+The model and base remain in place, so correcting one field does not mean starting again.
+
+1:50  Look up a record
+Suggested results include both a driver and a vehicle. Choose the empty example to see the recovery path.
+
+1:55  Clear a search
+A failed search offers two exits. Try another term or return to the fleet list.
+
+2:00  Track fuel
+December use totals 946 litres. The card ledger keeps transaction amounts separate from fuel volume.
+
+2:05  Check a receipt
+A 40-litre stop at ₹88 per litre gives a charge of ₹3,520. This is the same charge shown in recent activity.
+
+2:10  Find a fuel stop
+Open Stations to see the sample network along the corridor.
+
+2:15  Compare stops
+A directory below the route gives a text alternative to the station markers.
+
+2:20  Read the figures
+Revenue and costs use the same scale. The separate safety chart is scored out of 100.
+
+2:25  Build a report
+The report preview groups period, metrics and output format. The prototype simulates export.
+
+2:30  Review the export
+This confirmation represents the end of the report flow. No live system is connected.
+
+2:35  Triage alerts
+High-priority checks appear first. Open the low-fuel entry to see what the dispatcher can do next.
+
+2:40  Act on low fuel
+Vehicle 4102 has 12 percent remaining. The next action leads directly to fuel stops.
+
+2:45  Manage access
+Profile, fleet preferences, user permissions and integrations sit outside the daily dispatch views.
+
+2:50  Set thresholds
+The 15 percent threshold explains why a reading of 12 percent raised an alert.
+
+2:55  Inspect the system
+The design system is accessible from Settings for the walkthrough.
+
+3:00  Design choices
+Amber marks the main action. Dark text keeps it legible. Monospaced figures help align vehicle data.
+
+3:05  Tablet · 768 px
+Moving navigation into a menu frees space for the route. Alerts stack underneath.
+
+3:10  Mobile · 375 px
+Registration and status stay visible. The driver moves under the plate instead of forcing horizontal scrolling.
+
+3:15  Confirm on mobile
+One column keeps the selected truck and cost together. The booking action remains within easy reach.
+
+3:20  Passline
+Yogesh Thakur · Fleet Management System UI · Data Alcott Systems · DAS-LOG-002
